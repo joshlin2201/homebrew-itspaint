@@ -1,6 +1,6 @@
 cask "itspaint" do
-  version "0.24.0"
-  sha256 "6b52fcfaa3d46b43a439740286e0e6a54804aecd42efc8ad3008a00f8bce1d75"
+  version "0.25.0"
+  sha256 "fd28852588da216000dea72711aa68a99d03e1046011f7ab9e19cd9774642b30"
 
   url "https://github.com/joshlin2201/itspaint/releases/download/v#{version}/ItsPaint-#{version}.dmg"
   name "ItsPaint"
